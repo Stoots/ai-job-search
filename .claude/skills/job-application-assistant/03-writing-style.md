@@ -38,7 +38,7 @@ Employers scan applications quickly. Structure for easy reading:
 - Use descriptive subheadings that reflect content (not just "Introduction" / "Body")
 - Include industry-specific keywords in headings where natural
 - Write concisely - eliminate filler language
-- One page maximum (hard rule)
+- Cover letters: one page maximum (hard rule). The CV is two pages.
 
 ## Forward-Looking Framing (Best Practice)
 
